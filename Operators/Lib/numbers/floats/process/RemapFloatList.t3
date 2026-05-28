@@ -1,4 +1,6 @@
 {
+  "FormatVersion": 2,
+  "TixlVersion": "4.2.0.2",
   "Id": "f4e26a76-f8c4-4889-b1dc-c690cd078296"/*RemapFloatList*/,
   "Inputs": [
     {

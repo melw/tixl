@@ -5,11 +5,11 @@ namespace Lib.numbers.floats.process;
 [Guid("f4e26a76-f8c4-4889-b1dc-c690cd078296")]
 public sealed class RemapFloatList : Instance<RemapFloatList>
 {
-    [Input(Guid = "80eed18c-5453-4088-9e96-e5d42f9776c3")]
-    public readonly InputSlot<Vector2> BiasAndGain = new();
-
     [Input(Guid = "fdc8c3ea-30cb-4f31-9469-435a87b34028")]
     public readonly InputSlot<List<float>> FloatList = new();
+
+    [Input(Guid = "80eed18c-5453-4088-9e96-e5d42f9776c3")]
+    public readonly InputSlot<Vector2> BiasAndGain = new();
 
     [Input(Guid = "023147fa-fae5-446c-b24a-88b0cb6bc27b", MappedType = typeof(Modes))]
     public readonly InputSlot<int> Mode = new();
